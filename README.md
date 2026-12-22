@@ -10,7 +10,7 @@ machine. Every tool here is free and open source.
 | `ghostty/shaders/starfield.glsl` | Drifting, twinkling stars and a faint nebula, drawn only on the dark background |
 | `ghostty/shaders/comet-cursor.glsl` | A short comet trail when the cursor jumps a few cells |
 | `zsh/zshrc` | Oh My Zsh, plugins, fzf-tab settings and the eza/bat/lazygit aliases |
-| `Brewfile` | Ghostty, JetBrainsMono Nerd Font, eza, bat, lazygit, fastfetch, fzf |
+| `Brewfile` | Ghostty, JetBrainsMono Nerd Font, eza, bat, lazygit, fzf |
 | `install.sh` | Sets all of this up and can be run again safely |
 
 ## Set up a new Mac
@@ -81,8 +81,8 @@ the shared file.
   terminal's global shortcut depends on the desktop. On Debian and Ubuntu,
   `bat` is installed as `batcat`, so the `cat` alias stays off until there's a
   `bat` command.
-- **Claude Code's shell** sets `CLAUDECODE=1`. `zsh/zshrc` skips the aliases and
-  banner there, so tools see plain `ls` and `cat` output.
+- **Claude Code's shell** sets `CLAUDECODE=1`. `zsh/zshrc` skips the aliases
+  there, so tools see plain `ls` and `cat` output.
 - **Turning a shader off:** comment out its `custom-shader` line and reload.
 - **`ghostty` on PATH:** Ghostty adds its CLI to PATH only in its own windows.
   Elsewhere on macOS, use `/Applications/Ghostty.app/Contents/MacOS/ghostty`.

@@ -37,6 +37,4 @@ if [[ -o interactive && -z "$CLAUDECODE" ]]; then
   fi
   command -v bat >/dev/null && alias cat="bat --paging=never"
   command -v lazygit >/dev/null && alias lg="lazygit"
-  # Banner on new Ghostty windows only.
-  [[ "$TERM_PROGRAM" == "ghostty" ]] && command -v fastfetch >/dev/null && fastfetch
 fi

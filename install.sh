@@ -39,8 +39,8 @@ if [[ "$(uname)" == Darwin ]]; then
   fi
   brew bundle --file="$DOTFILES/Brewfile"
 else
-  echo "  Not macOS: install Ghostty, JetBrainsMono Nerd Font, eza, bat, lazygit,"
-  echo "  fastfetch and fzf with your package manager."
+  echo "  Not macOS: install Ghostty, JetBrainsMono Nerd Font, eza, bat, lazygit"
+  echo "  and fzf with your package manager."
 fi
 
 echo "2. Oh My Zsh and plugins"
