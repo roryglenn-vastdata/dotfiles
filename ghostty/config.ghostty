@@ -2,7 +2,9 @@
 # Reload with cmd+shift+, ; check with ghostty +validate-config ; full docs: ghostty +show-config --default --docs
 
 # --- Look ---
-theme = dark:TokyoNight Night,light:TokyoNight Day
+# Always dark, even when macOS switches to light. window-theme covers the title bar and tabs.
+theme = TokyoNight Night
+window-theme = dark
 font-family = JetBrainsMono Nerd Font
 font-size = 14
 background-opacity = 0.92
